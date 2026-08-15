@@ -64,7 +64,7 @@ The firmware follows a robust **State-Machine Logic**:
 ---
 
 ## 👨‍💻 Developer
-**Abhay** *Electrical & Electronics Engineer | HIET (2026)*
+**Abhay** *EE | GHEC (2026)*
 *10 SGPA Diploma Holder | Govt. Polytechnic Kangra*
 
 <p align="left">
